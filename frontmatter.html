@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Front Matter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script>
+var runestoneMathReady = new Promise((resolve) => window.rsMathReady = resolve);
+window.MathJax = {
+  "tex": {
+    "inlineMath": [
+      [
+        "\\(",
+        "\\)"
+      ]
+    ],
+    "tags": "none",
+    "tagSide": "right",
+    "tagIndent": ".8em",
+    "packages": {
+      "[+]": [
+        "base",
+        "extpfeil",
+        "ams",
+        "amscd",
+        "color",
+        "newcommand",
+        "knowl"
+      ]
+    }
+  },
+  "options": {
+    "ignoreHtmlClass": "tex2jax_ignore|ignore-math",
+    "processHtmlClass": "process-math"
+  },
+  "chtml": {
+    "scale": 0.98,
+    "mtextInheritFont": true
+  },
+  "loader": {
+    "load": [
+      "input/asciimath",
+      "[tex]/extpfeil",
+      "[tex]/amscd",
+      "[tex]/color",
+      "[tex]/newcommand",
+      "[pretext]/mathjaxknowl3.js"
+    ],
+    "paths": {
+      "pretext": "_static/pretext/js"
+    }
+  },
+  "startup": {
+    pageReady() {
+      return MathJax.startup.defaultPageReady().then(function () {
+      console.log("in ready function");
+      rsMathReady();
+      }
+    )}
+  }
+};
+</script><script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta property="book:title" content="Math 467">
+<meta property="book:author" content="Max Lahn">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/pretext.js"></script><script src="_static/pretext/js/pretext_add_on.js?x=1"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '7.11.10';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.3dca4b99808f4053.bundle.js"></script><script src="_static/prefix-723.3e6434f80549315a.bundle.js"></script><script src="_static/prefix-runestone.80892ed1280c2803.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-723.3bccd435914aa0ff.css">
+<link rel="stylesheet" type="text/css" href="_static/prefix-runestone.6ec5960970d8b364.css">
+<script src="_static/pretext/js/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/pretext_search.js"></script><script src="_static/pretext/js/knowl.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="lahn-math467" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead"><div class="ptx-banner"><div class="title-container">
+<h1 class="heading"><a href="math467-introduction-to-number-theory.html"><span class="title">Math 467</span> <span class="subtitle">Introduction to Number Theory</span></a></h1>
+<p class="byline">Max Lahn</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="searchbox">
+<div class="searchwidget"><button id="searchbutton" class="searchbutton button" type="button" title="Search book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<div id="searchresultsplaceholder" class="searchresultsplaceholder" style="display: none">
+<div class="search-results-controls">
+<input aria-label="Search term" id="ptxsearch" class="ptxsearch" type="text" name="terms" placeholder="Search term"><button title="Close search" id="closesearchresults" class="closesearchresults"><span class="material-symbols-outlined">close</span></button>
+</div>
+<h2 class="search-results-heading">Search Results: </h2>
+<div id="searchempty" class="searchempty"><span>No results.</span></div>
+<ol id="searchresults" class="searchresults"></ol>
+</div>
+</div>
+<span class="nav-other-controls"><button id="light-dark-button" class="light-dark-button button" title="Dark Mode"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span class="name">Dark Mode</span></button></span><span class="treebuttons"><a class="previous-button button" href="math467-introduction-to-number-theory.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="math467-introduction-to-number-theory.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="front-colophon.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(  \RequirePackage{mathtools}
+
+  
+
+    \DeclarePairedDelimiter{\parens}{\lparen}{\rparen} 
+    \NewDocumentCommand{\of}{ m }{ \parens*{ #1 } }
+
+    \DeclarePairedDelimiter{\bracks}{\lbrack}{\rbracks} 
+    \NewDocumentCommand{\class}{ m }{ \bracks*{ #1 } }
+
+    \DeclarePairedDelimiter{\braces}{\lbrace}{\rbrace} 
+    \NewDocumentCommand{\set}{ m }{ \braces*{ #1 } }
+
+    \DeclarePairedDelimiter{\verts}{\lvert}{\rvert} 
+    \NewDocumentCommand{\abs}{ m }{ \verts*{ #1 } }
+
+    \DeclarePairedDelimiter{\Verts}{\lVert}{\rVert} 
+    \NewDocumentCommand{\norm}{ m }{ \Verts*{ #1 } }
+
+    \DeclarePairedDelimiter{\angles}{\langle}{\rangle} 
+    \NewDocumentCommand{\gen}{ m }{ \angles*{ #1 } }
+
+    \DeclarePairedDelimiter{\ceils}{\lceil}{\rceil} 
+    \NewDocumentCommand{\ceil}{ m }{ \ceils*{ #1 } }
+
+    \DeclarePairedDelimiter{\floors}{\lfloor}{\rfloor} 
+    \NewDocumentCommand{\floor}{ m }{ \parens*{ #1 } }
+
+    \DeclarePairedDelimiter{\doublebracks}{\llbrack}{\rrbrack} 
+    \NewDocumentCommand{\doubleclass}{ m }{ \doublebracks*{ #1 } }
+
+    \DeclarePairedDelimiter{\ucorns}{\ulcorner}{\urcorner} 
+    \NewDocumentCommand{\ucorn}{ m }{ \ucorns*{ #1 } }
+
+    \DeclarePairedDelimiter{\lcorns}{\llcorner}{\lrcorner} 
+    \NewDocumentCommand{\lcorn}{ m }{ \lcorns*{ #1 } }
+
+    \DeclarePairedDelimiter{\inccorns}{\llcorner}{\urcorner} 
+    \NewDocumentCommand{\inccorn}{ m }{ \inccorns*{ #1 } }
+
+    \DeclarePairedDelimiter{\deccorns}{\ulcorner}{\lrcorner} 
+    \NewDocumentCommand{\deccorn}{ m }{ \deccorns*{ #1 } }
+
+    
+
+      \NewDocumentCommand{\opint}{ m m }{ \parens*{ { #1 } , { #2 } } } 
+
+      \NewDocumentCommand{\clint}{ m m }{ \bracks*{ { #1 } , { #2 } } } 
+
+      \DeclarePairedDelimiter{\parenbracks}{\lparen}{\rbrack} 
+      \NewDocumentCommand{\opclint}{ m }{ \parenbracks*{ #1 } }
+
+      \DeclarePairedDelimiter{\brackparens}{\lbrack}{\rparen} 
+      \NewDocumentCommand{\clopint}{ m }{ \brackparens*{ #1 } }
+
+    
+
+      \NewDocumentCommand{\inner}{ m m }{ \angles*{ { #1 } , { #2 } } } 
+
+      \DeclarePairedDelimiter{\bras}{\langle}{\rvert} 
+      \NewDocumentCommand{\bra}{ m }{ \bras*{ #1 } }
+
+      \DeclarePairedDelimiter{\kets}{\lvert}{\rangle} 
+      \NewDocumentCommand{\ket}{ m }{ \kets*{ #1 } }
+
+      \DeclarePairedDelimiter{\rests}{.}{\vert} 
+      \NewDocumentCommand{\rest}{ m }{ \rests*{ #1 } }
+
+  
+
+    
+
+      \NewDocumentCommand{\N}{} 
+        { \mathbb{ N } }
+
+      \NewDocumentCommand{\Z}{ s } 
+        { \IfBooleanTF{#1}
+          { \overline{ \mathbb{ Z } } }
+          { \mathbb{ Z } } }
+
+      \NewDocumentCommand{\Q}{ s } 
+        { \IfBooleanTF{#1}
+          { \overline{ \mathbb{ Q } } }
+        { \mathbb{ Q } } }
+
+      \NewDocumentCommand{\R}{ s } 
+        { \IfBooleanTF{#1}
+          { \overline{ \mathbb{ R } } }
+          { \mathbb{ R } } }
+
+      \NewDocumentCommand{\C}{ s } 
+        { \IfBooleanTF{#1}
+          { \overline{ \mathbb{ C } } }
+          { \mathbb{ C } } }
+
+      \NewDocumentCommand{\Quat}{} 
+        { \mathbb{ H } }
+
+      \NewDocumentCommand{\Oct}{} 
+        { \mathbb{ O } }
+
+      \NewDocumentCommand{\F}{} 
+        { \mathbb{ F } }
+
+    
+
+      \NewDocumentCommand{\Euc}{} 
+        { \mathbb{ E } }
+
+      \NewDocumentCommand{\Sph}{} 
+        { \mathbb{ S } }
+
+      \NewDocumentCommand{\Hyp}{} 
+        { \mathbb{ H } }
+
+      \NewDocumentCommand{\B}{} 
+        { \mathbb{ B } }
+
+      \NewDocumentCommand{\D}{} 
+        { \mathbb{ D } }
+
+      \NewDocumentCommand{\I}{} 
+        { \mathbb{ I } }
+
+      \NewDocumentCommand{\T}{} 
+        { \mathbb{ T } }
+
+      \NewDocumentCommand{\RP}{ E{ ^ }{ 1 } } 
+        { \mathbb{ RP }^{ #1 } }
+
+      \NewDocumentCommand{\CP}{ E{ ^ }{ 1 } } 
+        { \mathbb{ CP }^{ #1 } }
+
+      \NewDocumentCommand{\QP}{ E{ ^ }{ 1 } } 
+        { \mathbb{ QP }^{ #1 } }
+
+      \NewDocumentCommand{\OP}{ E{ ^ }{ 1 } } 
+        { \mathbb{ OP }^{ #1 } }
+
+      \NewDocumentCommand{\Proj}{} 
+        { \mathbb{ P } }
+
+  
+
+    \NewDocumentCommand{\dom}{} 
+      { \mathrm{ dom } }
+
+    \NewDocumentCommand{\codom}{} 
+      { \mathrm{ codom } }
+
+    \NewDocumentCommand{\im}{} 
+      { \mathrm{ im } }
+
+    \NewDocumentCommand{\coim}{} 
+      { \mathrm{ coim } }
+
+    \RenewDocumentCommand{\ker}{} 
+      { \mathrm{ ker } }
+
+    \NewDocumentCommand{\coker}{} 
+      { \mathrm{ coker } }
+
+    
+
+      \NewDocumentCommand{\ord}{} 
+        { \mathrm{ ord } }
+
+      \NewDocumentCommand{\nsl}{} 
+        { \mathrel{ \lhd } }
+
+      \NewDocumentCommand{\nsg}{} 
+        { \mathrel{ \rhd } }
+
+      \NewDocumentCommand{\nsleq}{} 
+        { \mathrel{ \unlhd } }
+
+      \NewDocumentCommand{\nsgeq}{} 
+        { \mathrel{ \unrhd } }
+
+      \NewDocumentCommand{\Cent}{} 
+        { \mathrm{ Z } }
+
+      \NewDocumentCommand{\Centz}{} 
+        { \mathrm{ C } }
+
+      \NewDocumentCommand{\Normz}{} 
+        { \mathrm{ N } }
+    
+      \NewDocumentCommand{\ind}{ m m } 
+        { \bracks*{ { #1 } : { #2 } } }
+    
+    \NewDocumentCommand{\comm}{ m m } 
+      { \bracks*{ { #1 } , { #2 } } }
+
+    \NewDocumentCommand{\stabz}{} 
+      { \mathrm{ stab } }
+
+    \NewDocumentCommand{\Fix}{} 
+      { \mathrm{ Fix } }
+
+    \NewDocumentCommand{\Cay}{} 
+      { \mathrm{ Cay } }
+    
+  
+
+    \NewDocumentCommand{\Aut}{} 
+      { \mathrm{ Aut } }
+
+    \NewDocumentCommand{\Inn}{} 
+      { \mathrm{ Inn } }
+
+    \NewDocumentCommand{\Out}{} 
+      { \mathrm{ Out } }
+
+    \NewDocumentCommand{\Gal}{} 
+      { \mathrm{ Gal } }
+
+    \NewDocumentCommand{\Homeo}{} 
+      { \mathrm{ Homeo } }
+
+    \NewDocumentCommand{\Diff}{} 
+      { \mathrm{ Diff } }
+
+    \NewDocumentCommand{\Bihol}{} 
+      { \mathrm{ Bihol } }
+
+    \NewDocumentCommand{\Isom}{} 
+      { \mathrm{ Isom } }
+
+    \NewDocumentCommand{\Deck}{} 
+      { \mathrm{ Deck } }
+
+    \NewDocumentCommand{\QI}{} 
+      { \mathrm{ QI } }
+
+    \NewDocumentCommand{\MCG}{} 
+      { \mathrm{ MCG } }
+    
+  
+    
+    \NewDocumentCommand{\GL}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ gl } }
+        { \mathrm{ GL } } }
+    
+    \NewDocumentCommand{\PGL}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ pgl } }
+        { \mathrm{ PGL } } }
+    
+    \NewDocumentCommand{\SL}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ sl } }
+        { \operatorname{ SL } } }
+    
+    \NewDocumentCommand{\PSL}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ psl } }
+        { \mathrm{ PSL } } }
+    
+    \NewDocumentCommand{\Ort}{ s } 
+      { \IfBooleanTF{#1}
+        { \\mathfrak{ o } }
+        { \mathrm{ O } } }
+    
+    \NewDocumentCommand{\PO}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ po } }
+        { \mathrm{ PO } } }
+    
+    \NewDocumentCommand{\SO}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ so } }
+        { \mathrm{ SO } } }
+    
+    \NewDocumentCommand{\PSO}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ pso } }
+        { \mathrm{ PSO } } }
+    
+    \NewDocumentCommand{\U}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ u } }
+        { \mathrm{ U } } }
+    
+    \NewDocumentCommand{\PU}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ pu } }
+        { \mathrm{ PU } } }
+    
+    \NewDocumentCommand{\SU}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ su } }
+        { \mathrm{ SU } } }
+    
+    \NewDocumentCommand{\PSU}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ psu } }
+        { \mathrm{ PSU } } }
+    
+    \NewDocumentCommand{\Sp}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ sp } }
+        { \mathrm{ Sp } } }
+    
+    \NewDocumentCommand{\PSp}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ psp } }
+        { \mathrm{ PSp } } }
+    
+    \NewDocumentCommand{\USp}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ usp } }
+        { \mathrm{ USp } } }
+    
+    \NewDocumentCommand{\PUSp}{ s } 
+      { \IfBooleanTF{#1}
+        { \mathfrak{ pusp } }
+        { \mathrm{ PUSp } } }
+    
+    \NewDocumentCommand{\Aff}{} 
+      { \mathrm{ Aff } }
+    
+    \NewDocumentCommand{\SAff}{} 
+      { \mathrm{ SAff } }
+    
+    \NewDocumentCommand{\g}{} 
+      { \mathfrak{ g } }
+    
+  
+    
+    \NewDocumentCommand{\Mat}{} 
+      { \mathcal{ M } }
+    
+    \NewDocumentCommand{\End}{} 
+      { \mathrm{ End } }
+    
+    \NewDocumentCommand{\Tens}{} 
+      { \mathcal{ T } }
+    
+    \NewDocumentCommand{\SymTens}{} 
+      { \Theta }
+    
+    \NewDocumentCommand{\AltTens}{} 
+      { \Lambda }
+    
+  
+      
+    \NewDocumentCommand{\vect}{ m } 
+      { \mathbf{ #1 } }
+    
+    \NewDocumentCommand{\lspan}{} 
+      { \mathrm{ span } }
+    
+    \RenewDocumentCommand{\dim}{} 
+      { \mathrm{ dim } }
+    
+    \NewDocumentCommand{\codim}{} 
+      { \mathrm{ codim } }
+    
+    \NewDocumentCommand{\rk}{} 
+      { \mathrm{ rk } }
+    
+    \RenewDocumentCommand{\det}{} 
+      { \mathrm{ det } }
+    
+    \NewDocumentCommand{\tr}{} 
+      { \mathrm{ tr } }
+    
+    \NewDocumentCommand{\trans}{ m } 
+      { { #1 }^{ \mathrm{ T } } }
+    
+    \NewDocumentCommand{\contra}{ m } 
+      { { #1 }^{ -\mathrm{ T } } }
+    
+    \NewDocumentCommand{\adj}{ m } 
+      { { #1 }^{ \dag } }
+    
+    \NewDocumentCommand{\diag}{} 
+      { \mathrm{ diag } }
+    
+    \NewDocumentCommand{\Gr}{} 
+      { \mathrm{ Gr } }
+    
+    \NewDocumentCommand{\Flag}{} 
+      { \mathcal{ F } }
+      
+  
+    
+    \NewDocumentCommand{\ob}{} 
+      { \mathrm{ ob } }
+    
+    \RenewDocumentCommand{\hom}{} 
+      { \mathrm{ hom } }
+    
+    \NewDocumentCommand{\id}{} 
+      { \mathrm{ id } }
+    
+    \NewDocumentCommand{\inv}{} 
+      { \mathrm{ inv } }
+    
+    \NewDocumentCommand{\op}{ m } 
+      { { #1 }^{ \mathrm{ op } } }
+      
+  
+      
+    \NewDocumentCommand{\Set}{} 
+      { \mathbf{ Set } }
+      
+    \NewDocumentCommand{\Rel}{} 
+      { \mathbf{ Rel } }
+      
+    \NewDocumentCommand{\Grp}{} 
+      { \mathbf{ Grp } }
+      
+    \NewDocumentCommand{\Ab}{} 
+      { \mathbf{ Ab } }
+      
+    \NewDocumentCommand{\Ring}{} 
+      { \mathbf{ Ring } }
+      
+    \NewDocumentCommand{\Rng}{} 
+      { \mathbf{ Rng } }
+      
+    \NewDocumentCommand{\IntDom}{} 
+      { \mathbf{ IntDom } }
+      
+    \NewDocumentCommand{\Field}{} 
+      { \mathbf{ Field } }
+      
+    \NewDocumentCommand{\Top}{} 
+      { \mathbf{ Top } }
+      
+    \NewDocumentCommand{\hTop}{} 
+      { \mathbf{ hTop } }
+      
+    \NewDocumentCommand{\Met}{} 
+      { \mathbf{ Met } }
+      
+    \NewDocumentCommand{\Man}{ E{ ^ }{ \infty } } 
+      { \mathbf{ Man }^{ #1 } }
+      
+    \NewDocumentCommand{\Vect}{} 
+      { \mathbf{ Vect } }
+      
+    \NewDocumentCommand{\Cat}{} 
+      { \mathbf{ Cat } }
+      
+    \NewDocumentCommand{\Fun}{} 
+      { \mathbf{ Fun } }
+      
+
+
+  
+      
+    \NewDocumentCommand{\Int}{} 
+      { \mathrm{ Int } }
+      
+    \NewDocumentCommand{\Cl}{} 
+      { \mathrm{ Cl } }
+      
+    \NewDocumentCommand{\Bd}{} 
+      { \mathrm{ Bd } }
+      
+    \NewDocumentCommand{\Ext}{} 
+      { \mathrm{ Ext } }
+      
+    \NewDocumentCommand{\supp}{} 
+      { \mathrm{ supp } }
+  
+  
+      
+    \NewDocumentCommand{\mS}{} 
+      { \mathrm{ Int } }
+      
+    \NewDocumentCommand{\mB}{} 
+      { \mathrm{ Int } }
+      
+    \NewDocumentCommand{\mD}{} 
+      { \mathrm{ Int } }
+      
+    \NewDocumentCommand{\diam}{} 
+      { \mathrm{ Int } }
+  
+    \DeclareMathOperator*{\uniflim}{ unif \, lim } 
+      
+    \NewDocumentCommand{\len}{} 
+      { \mathrm{ len } }
+  
+  
+      
+    \NewDocumentCommand{\CDiff}{} 
+      { \mathrm{ C } }
+      
+    \NewDocumentCommand{\UC}{} 
+      { \mathrm{ UC } }
+      
+    \NewDocumentCommand{\LC}{} 
+      { \mathrm{ LC } }
+      
+    \NewDocumentCommand{\Bdd}{} 
+      { \mathrm{ Bdd } }
+      
+    \NewDocumentCommand{\BC}{} 
+      { \mathrm{ BC } }
+      
+    \NewDocumentCommand{\BUC}{} 
+      { \mathrm{ BUC } }
+      
+    \NewDocumentCommand{\BLC}{} 
+      { \mathrm{ BLC } }
+      
+    \NewDocumentCommand{\Lp}{ E{ ^ }{ p } } 
+      { \mathrm{ L }^{ #1 } }
+      
+    \NewDocumentCommand{\lp}{ E{ ^ }{ p } } 
+      { \ell^{ #1 } }
+  
+  
+      
+    \NewDocumentCommand{\Exp}{} 
+      { \mathbb{ E } }
+      
+    \NewDocumentCommand{\Var}{} 
+      { \mathbb{ V } }
+      
+    \NewDocumentCommand{\Borel}{} 
+      { \mathscr{ B } }
+      
+    \NewDocumentCommand{\Haus}{} 
+      { \mathscr{ H } }
+    
+    \DeclareMathOperator*{\esssup}{ ess \, sup } 
+    
+    \DeclareMathOperator*{\essinf}{ ess \, inf } 
+    
+
+
+  
+  
+    \NewDocumentCommand{\diff}{} 
+      { \mathrm{ d } }
+  
+    \NewDocumentCommand{\pdiff}{} 
+      { \partial }
+  
+    \NewDocumentCommand{\ddiff}{} 
+      { \partial }
+  
+    \NewDocumentCommand{\del}{} 
+      { \mathrm{ d } }
+      
+    
+      
+    
+  
+    \NewDocumentCommand{\Jac}{} 
+      { \mathbf{ J } }
+  
+    \NewDocumentCommand{\grad}{} 
+      { \mathbf{ grad } }
+  
+    \NewDocumentCommand{\divg}{} 
+      { \mathbf{ div } }
+  
+    \NewDocumentCommand{\curl}{} 
+      { \mathbf{ curl } }
+  
+    \NewDocumentCommand{\Lap}{} 
+      { \Delta }
+  
+    \NewDocumentCommand{\Sec}{} 
+      { \Gamma }
+  
+    \NewDocumentCommand{\VF}{} 
+      { \mathfrak{ X } }
+  
+    \NewDocumentCommand{\DF}{} 
+      { \Omega }
+  
+    \NewDocumentCommand{\dRCoh}{} 
+      { \mathrm{ H }_{ \mathrm{ dR } } }
+  
+
+  
+  \NewDocumentCommand{\card}{ m } 
+    { \verts*{ #1 } }
+  
+  \NewDocumentCommand{\ps}{} 
+    { \mathscr{ P } }
+  
+  \NewDocumentCommand{\rel}{ m } 
+    { \quad \mathrm{ rel } \: { #1 } }
+  
+  \NewDocumentCommand{\oparg}{} 
+    { \: \cdot \: }
+  
+  \NewDocumentCommand{\symdiff}{} 
+    { \mathbin{ \triangle } }
+  
+  
+    
+    \NewDocumentCommand{\sgn}{} 
+      { \mathrm{ sgn } }
+    
+    \RenewDocumentCommand{\Re}{} 
+      { \mathrm{ Re } }
+    
+    \RenewDocumentCommand{\Im}{} 
+      { \mathrm{ Im } }
+    
+    \RenewDocumentCommand{\arg}{} 
+      { \mathrm{ arg } }
+    
+    \NewDocumentCommand{\Arg}{} 
+      { \mathrm{ Arg } }
+    
+    \RenewDocumentCommand{\exp}{} 
+      { \mathrm{ exp } }
+    
+    \RenewDocumentCommand{\log}{} 
+      { \mathrm{ log } }
+    
+    \NewDocumentCommand{\Log}{} 
+      { \mathrm{ Log } }
+    
+    \RenewDocumentCommand{\ln}{} 
+      { \mathrm{ ln } }
+    
+    \RenewDocumentCommand{\gcd}{} 
+      { \mathrm{ gcd } }
+    
+    \NewDocumentCommand{\lcm}{} 
+      { \mathrm{ lcm } }
+    
+    \NewDocumentCommand{\proj}{} 
+      { \mathrm{ proj } }
+    
+    \NewDocumentCommand{\inj}{} 
+      { \mathrm{ inj } }
+    
+    \NewDocumentCommand{\coproj}{} 
+      { \mathrm{ id } }
+  
+  
+    
+    \RenewDocumentCommand{\sin}{} 
+      { \mathrm{ sin } }
+    
+    \RenewDocumentCommand{\cos}{} 
+      { \mathrm{ cos } }
+    
+    \RenewDocumentCommand{\tan}{} 
+      { \mathrm{ tan } }
+    
+    \RenewDocumentCommand{\sec}{} 
+      { \mathrm{ sec } }
+    
+    \RenewDocumentCommand{\csc}{} 
+      { \mathrm{ csc } }
+    
+    \RenewDocumentCommand{\cot}{} 
+      { \mathrm{ cot } }
+    
+    \RenewDocumentCommand{\arcsin}{} 
+      { \mathrm{ arcsin } }
+    
+    \RenewDocumentCommand{\arccos}{} 
+      { \mathrm{ arccos } }
+    
+    \RenewDocumentCommand{\arctan}{} 
+      { \mathrm{ arctan } }
+    
+    \NewDocumentCommand{\arcsec}{} 
+      { \mathrm{ arcsec } }
+    
+    \NewDocumentCommand{\arccsc}{} 
+      { \mathrm{ arccsc } }
+    
+    \NewDocumentCommand{\arccot}{} 
+      { \mathrm{ arccot } }
+    
+    \NewDocumentCommand{\Arcsin}{} 
+      { \mathrm{ Arcsin } }
+    
+    \NewDocumentCommand{\Arccos}{} 
+      { \mathrm{ Arccos } }
+    
+    \NewDocumentCommand{\Arctan}{} 
+      { \mathrm{ Arctan } }
+    
+    \NewDocumentCommand{\Arcsec}{} 
+      { \mathrm{ Arcsec } }
+    
+    \NewDocumentCommand{\Arccsc}{} 
+      { \mathrm{ Arccsc } }
+    
+    \NewDocumentCommand{\Arccot}{} 
+      { \mathrm{ Arccot } }
+    
+    \RenewDocumentCommand{\sinh}{} 
+      { \mathrm{ sinh } }
+    
+    \RenewDocumentCommand{\cosh}{} 
+      { \mathrm{ cosh } }
+    
+    \RenewDocumentCommand{\tanh}{} 
+      { \mathrm{ tanh } }
+    
+    \NewDocumentCommand{\sech}{} 
+      { \mathrm{ sech } }
+    
+    \NewDocumentCommand{\csch}{} 
+      { \mathrm{ csch } }
+    
+    \RenewDocumentCommand{\coth}{} 
+      { \mathrm{ coth } }
+    
+    \NewDocumentCommand{\arsinh}{} 
+      { \mathrm{ arsinh } }
+    
+    \NewDocumentCommand{\arcosh}{} 
+      { \mathrm{ arcosh } }
+    
+    \NewDocumentCommand{\artanh}{} 
+      { \mathrm{ artanh } }
+    
+    \NewDocumentCommand{\arsech}{} 
+      { \mathrm{ arsech } }
+    
+    \NewDocumentCommand{\arcsch}{} 
+      { \mathrm{ arcsch } }
+    
+    \NewDocumentCommand{\arcoth}{} 
+      { \mathrm{ arcoth } }
+    
+    \NewDocumentCommand{\Arsinh}{} 
+      { \mathrm{ Arsinh } }
+    
+    \NewDocumentCommand{\Arcosh}{} 
+      { \mathrm{ Arcosh } }
+    
+    \NewDocumentCommand{\Artanh}{} 
+      { \mathrm{ Artanh } }
+    
+    \NewDocumentCommand{\Arsech}{} 
+      { \mathrm{ Arsech } }
+    
+    \NewDocumentCommand{\Arcsch}{} 
+      { \mathrm{ Arcsch } }
+    
+    \NewDocumentCommand{\Arcoth}{} 
+      { \mathrm{ Arcoth } }
+  
+  
+  
+    \RenewDocumentCommand{\to}{ E{ _ ^ }{ {} {} } } 
+      { \xrightarrow[ #1 ]{ #2 } }
+  
+    \NewDocumentCommand{\from}{ E{ _ ^ }{ {} {} } } 
+      { \xleftarrow[ #1 ]{ #2 } }
+  
+    \NewDocumentCommand{\tofrom}{ E{ _ ^ }{ {} {} } } 
+      { \xleftrightarrow[ #1 ]{ #2 } }
+    
+    \NewDocumentCommand{\upto}{} 
+      { \nearrow }
+    
+    \NewDocumentCommand{\upfrom}{} 
+      { \nwarrow }
+    
+    \NewDocumentCommand{\downto}{} 
+      { \searrow }
+    
+    \NewDocumentCommand{\downfrom}{} 
+      { \swarrow }
+    
+    
+    
+    \NewDocumentCommand{\actson}{}  
+      { \mathbin{ \curvearrowright } }
+    
+    \NewDocumentCommand{\actedon}{}  
+      { \mathbin{ \curvearrowleft } }
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" class="ptx-sidebar"><nav id="ptx-toc" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter active"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-logic-and-divisibility.html" class="internal"><span class="codenumber">1</span> <span class="title">Logic and Divisibility</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-numbers-and-archimedean-property.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Numbers and the Archimedean Property</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-numbers-and-archimedean-property.html#subsec-number-systems" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Number Systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-numbers-and-archimedean-property.html#subsec-archimedean-property" class="internal"><span class="codenumber">1.1.2</span> <span class="title">The Archimedean Property</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-induction.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Induction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-divisibility.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Divisibility</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-euclidean-algorithm.html" class="internal"><span class="codenumber">1.4</span> <span class="title">The Euclidean Algorithm</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-prime-numbers.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Prime Numbers</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-euclids-theorem.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Euclid’s Theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-modular-arithmetic-and-diophantine-equations.html" class="internal"><span class="codenumber">2</span> <span class="title">Modular Arithmetic and Diophantine Equations</span></a></div>
+<ul class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-introduction-to-modular-arithmetic.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Introduction to Modular Arithmetic</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-numeral-systems.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Numeral Systems</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-pythagorean-triples.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Pythagorean Triples</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-diophantine-equations.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Diophantine Equations</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter"><div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Backmatter</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content"><section class="frontmatter" id="frontmatter"><h2 class="heading">
+<span class="title">Math 467</span><span class="subtitle">Introduction to Number Theory</span>
+</h2>
+<div class="author">
+<div class="author-name">Max Lahn</div>
+<div class="author-info">Department of Mathematics<br>University of Wisconsin-Madison</div>
+</div>
+<div class="date">January 20, 2026</div>
+<nav class="summary-links"><ul><li><a href="front-colophon.html" class="internal"><span class="title">Colophon</span></a></li></ul></nav><div class="autopermalink" data-description="Front Matter"><a href="#frontmatter" title="Copy heading and permalink for Front Matter" aria-label="Copy heading and permalink for Front Matter">🔗</a></div></section></div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="math467-introduction-to-number-theory.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="front-colophon.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" src="https://runestone.academy/runestone/static/images/RAIcon_cropped.png" alt="Runstone Academy logo"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" src="https://www.mathjax.org/badge/badge-square-2.png" alt="MathJax logo"></a>
+</div>
+</body>
+</html>
